@@ -18,7 +18,7 @@ These commitments are starting hypotheses for public examination, not unquestion
 2. **Care and harm reduction:** take suffering seriously and seek to prevent avoidable harm.
 3. **Truthfulness:** distinguish evidence, inference, uncertainty, speculation, and value judgments.
 4. **Intellectual humility:** acknowledge fallibility and make correction possible.
-5. **Pluralism:** make room for different cultural, philosophical, and religious perspectives, within safeguards against coercion and harm.
+5. **Pluralism:** allow for differences in cultural, philosophical, and religious beliefs and practices, while maintaining safeguards against coercion and harm.
 6. **Accountability:** identify who made decisions, on what basis, and with what consequences.
 7. **Stewardship:** consider ecological systems and the interests of future generations.
 8. **Responsible intelligence:** treat capability as a source of responsibility, not an entitlement to control.
