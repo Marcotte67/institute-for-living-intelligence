@@ -23,3 +23,20 @@ A running record of questions, disagreements, new ideas, and proposed changes ra
 - **Issue to examine:** What counts as harm to others? Does the boundary include direct physical injury only, or also foreseeable psychological trauma, caregiving burdens, emergency-response exposure, and costs transferred to family or community? How foreseeable and substantial must these effects be before personal choice becomes a matter of public or shared concern?
 - **Tension:** Respect for individual agency versus the external effects of risky choices. The fact that a choice is made about one's own body does not necessarily mean its consequences remain private.
 - **Status:** Open question. No proposed wording change or resolution yet.
+
+### Review note 003
+
+- **Type:** Proposal / open question
+- **Date:** 2026-12-28
+- **Topic:** Public comparison of AI systems against a human-developed ethical framework.
+- **Question considered:** Should every sufficiently powerful AI system be required to demonstrate that it has been tested against a publicly developed human ethical framework, even if developers disagree with some of its conclusions?
+- **Observation / proposed direction:** The comparison should always be conducted. Differences between an AI system's behavior or stated principles and the public framework should be clearly flagged and published to users, who can then make their own judgments.
+- **Underlying value:** Transparency and informed human agency. The comparison should expose differences rather than conceal them or force developers and systems into artificial agreement.
+- **Issues to examine:**
+  1. Who defines “sufficiently powerful” and triggers the requirement?
+  2. Who maintains the public framework, and how are disagreements and minority views represented?
+  3. What exactly is compared: model statements, outputs on standardized scenarios, observed behavior, training objectives, or deployment policies?
+  4. How can differences be described fairly, without implying that the framework is automatically correct or that every deviation is a defect?
+  5. What information should users see, and how can disclosures be made understandable and useful?
+  6. How can testing resist gaming, selective reporting, and superficial compliance?
+- **Status:** Open question. This is a proposed transparency model for discussion, not an adopted ILI position or policy recommendation.
