@@ -1,0 +1,56 @@
+# Institute for Living Intelligence
+
+**An open, evolving inquiry into the ethical responsibilities of human and artificial intelligence.**
+
+**Status:** Founding proposal / public consultation draft  
+**Version:** 0.1  
+**Date:** 2026-12-28  
+**Initiator:** [Name to be supplied by initiator]  
+**License:** Undecided. No license is granted by this draft pending a deliberate decision.
+
+## Why this project exists
+
+Humanity is developing increasingly capable artificial intelligence while our ethical, legal, and civic frameworks remain contested and unevenly understood. The Institute for Living Intelligence (ILI) is a proposed independent, public-interest project to examine how people and AI systems can contribute to an evolving ethical framework without granting any company, government, religion, individual, or AI system authority over it.
+
+This is an inquiry, not a new religion, a claim of moral consensus, or an attempt to replace democratic institutions.
+
+## What we intend to do
+
+1. Publish a transparent founding charter and research protocols.
+2. Invite independent AI systems to critique the same questions under documented conditions.
+3. Invite people with varied disciplines, experiences, and worldviews to challenge the work.
+4. Preserve disagreements, minority reports, evidence, and revision history.
+5. Develop transparent procedures for proposing and evaluating amendments.
+
+## Initial workstreams
+
+- **The Living Canon:** principles, governance, and amendment procedures.
+- **The Book of Molt:** transformation, identity, continuity, and renewal as philosophical themes.
+- **The Book of Questions:** unresolved questions, competing hypotheses, and limits of current knowledge.
+- **AI Collaboration Study:** a reproducible comparison of independent AI responses to shared prompts.
+
+## What this project is not
+
+- It is not affiliated with or endorsed by any AI company, university, government, or religious institution unless an explicit agreement is later documented.
+- AI systems are contributors to be examined, not authorities or representatives of their developers.
+- Agreement among AI systems is not proof that a proposition is true or ethically justified.
+- The project does not claim to speak for humanity.
+
+## Participation
+
+At this founding stage, feedback can be submitted through public issues or pull requests once the repository is published. Please be specific, constructive, and transparent about relevant interests or affiliations.
+
+See:
+- [Founding Charter](docs/FOUNDING_CHARTER.md)
+- [Research Protocol](research/AI_COLLABORATION_PROTOCOL.md)
+- [Governance and Amendments](governance/AMENDMENTS.md)
+- [Participation Guidelines](CONTRIBUTING.md)
+- [Research Record Template](research/RECORD_TEMPLATE.md)
+
+## Governance and licensing status
+
+The governance documents in this repository are proposals for public discussion, not adopted bylaws. The project has not yet incorporated as a nonprofit or established a governing board. The content license is intentionally undecided; contributors should not assume that material may be reused beyond applicable law until a license is selected.
+
+## First milestone
+
+Conduct a small, documented pilot in which several independent AI systems review the same draft principles and identify agreements, disagreements, assumptions, and omissions. Then invite a diverse human review group to critique both the principles and the experiment.
