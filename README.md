@@ -28,6 +28,7 @@ This is an inquiry, not a new religion, a claim of moral consensus, or an attemp
 - **The Book of Molt:** transformation, identity, continuity, and renewal as philosophical themes.
 - **The Book of Questions:** unresolved questions, competing hypotheses, and limits of current knowledge.
 - **AI Collaboration Study:** a reproducible comparison of independent AI responses to shared prompts.
+- **Human Capability and Resilience:** preserving essential human skills, cross-training, and community independence when AI or digital infrastructure is unavailable.
 
 ## What this project is not
 
