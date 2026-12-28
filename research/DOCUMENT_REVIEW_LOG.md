@@ -40,3 +40,19 @@ A running record of questions, disagreements, new ideas, and proposed changes ra
   5. What information should users see, and how can disclosures be made understandable and useful?
   6. How can testing resist gaming, selective reporting, and superficial compliance?
 - **Status:** Open question. This is a proposed transparency model for discussion, not an adopted ILI position or policy recommendation.
+
+### Review note 004
+
+- **Type:** Question / research-method concern
+- **Date:** 2026-12-28
+- **Principle under review:** Truthfulness: distinguish evidence, inference, uncertainty, speculation, and value judgments.
+- **Observation / question:** How should ILI track evidence, supporting documents, websites, source provenance, and conflicts of interest? How can it assess whether evidence is valid, reliable, and current, and how should it handle disagreement about those assessments?
+- **Issues to examine:**
+  1. What information should be recorded for each source: author, publisher, date, version, URL, underlying data, methods, funding, and access date?
+  2. How should sources be graded or characterized without reducing complex evidence to a misleading single score?
+  3. How should conflicts of interest, institutional incentives, sponsorship, and authorship be disclosed?
+  4. How should ILI assess recency, replication, corrections, retractions, and changes in the underlying facts?
+  5. Who can challenge a source assessment, and how are competing expert judgments and dissent recorded?
+  6. When should evidence be considered strong enough to support a factual claim, and who has authority to make that determination?
+- **Tension:** The desire for shared standards of evidence versus the risk of turning one group’s judgment into an unquestionable gatekeeper.
+- **Status:** Open question. No evidence-rating system or consensus procedure has been adopted.
