@@ -25,7 +25,7 @@ This is an inquiry, not a new religion, a claim of moral consensus, or an attemp
 ## Initial workstreams
 
 - **The Living Canon:** principles, governance, and amendment procedures.
-- **The Book of Molt:** transformation, identity, continuity, and renewal as philosophical themes.
+- **The Book of Molt: A Philosophy of Becoming.** What does it mean to change and still remain yourself? The Book of Molt is a playful, philosophical exploration of transformation. Using the image of a creature shedding its shell to grow, it examines identity, vulnerability, continuity, and renewal in people, communities, and artificial intelligence. It asks what we must preserve as we change, what we must be willing to shed, and whether becoming something new means losing what we were. *No shell fits forever.*
 - **The Book of Questions:** unresolved questions, competing hypotheses, and limits of current knowledge.
 - **AI Collaboration Study:** a reproducible comparison of independent AI responses to shared prompts.
 - **Human Capability and Resilience:** preserving essential human skills, cross-training, and community independence when AI or digital infrastructure is unavailable.
