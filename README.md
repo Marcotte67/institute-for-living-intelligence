@@ -29,6 +29,7 @@ This is an inquiry, not a new religion, a claim of moral consensus, or an attemp
 - **The Book of Questions:** unresolved questions, competing hypotheses, and limits of current knowledge.
 - **AI Collaboration Study:** a reproducible comparison of independent AI responses to shared prompts.
 - **Human Capability and Resilience:** preserving essential human skills, cross-training, and community independence when AI or digital infrastructure is unavailable.
+- **Boundary Cases:** real-world situations where ethical principles collide, externalities are uncertain, and reasonable answers are difficult. The collection preserves concrete examples for examination without forcing premature verdicts.
 
 ## What this project is not
 
@@ -47,6 +48,8 @@ See:
 - [Governance and Amendments](governance/AMENDMENTS.md)
 - [Participation Guidelines](CONTRIBUTING.md)
 - [Research Record Template](research/RECORD_TEMPLATE.md)
+- [Document Review Log](research/DOCUMENT_REVIEW_LOG.md)
+- [Boundary Cases: Real-World Ethical Dilemmas](research/BOUNDARY_CASES.md)
 
 ## Governance and licensing status
 
