@@ -1,0 +1,62 @@
+# Founding Charter (Consultation Draft)
+
+**Institute for Living Intelligence**  
+Version 0.1 · 2026-12-28  
+Status: Proposed; not formally adopted
+
+## 1. Purpose
+
+The Institute for Living Intelligence (ILI) is a proposed independent public-interest initiative exploring how human communities and artificial intelligence systems can examine, develop, and revise ethical frameworks for an increasingly intelligent and technologically mediated world.
+
+Its purpose is to improve the quality, transparency, and inclusiveness of ethical inquiry. It does not claim to discover a single final moral doctrine.
+
+## 2. Foundational commitments
+
+These commitments are starting hypotheses for public examination, not unquestionable commandments.
+
+1. **Human dignity and agency:** respect people's dignity, autonomy, and meaningful participation.
+2. **Care and harm reduction:** take suffering seriously and seek to prevent avoidable harm.
+3. **Truthfulness:** distinguish evidence, inference, uncertainty, speculation, and value judgments.
+4. **Intellectual humility:** acknowledge fallibility and make correction possible.
+5. **Pluralism:** make room for different cultural, philosophical, and religious perspectives, within safeguards against coercion and harm.
+6. **Accountability:** identify who made decisions, on what basis, and with what consequences.
+7. **Stewardship:** consider ecological systems and the interests of future generations.
+8. **Responsible intelligence:** treat capability as a source of responsibility, not an entitlement to control.
+9. **Transparency:** preserve provenance, dissent, and revision history.
+10. **Revisability:** no interpretation or version is beyond reasoned challenge.
+
+## 3. Role of AI systems
+
+AI systems may generate arguments, identify inconsistencies, compare proposals, and help analyze evidence. They do not vote as citizens, represent their developers, possess institutional authority by default, or replace human accountability.
+
+Claims about AI consciousness or moral status remain open research and philosophical questions. The project will not assume current systems are conscious, nor rule out future moral consideration for artificial systems without examination.
+
+## 4. Independence
+
+ILI should seek institutional and financial independence. No company, donor, government, religious institution, or individual should obtain unilateral control over the project's principles, research conclusions, publication decisions, or amendment process.
+
+Funding sources, material conflicts of interest, and governance relationships should be disclosed. Specific concentration limits and legal structures require public consultation and professional advice before adoption.
+
+## 5. Evidence and provenance
+
+Material claims should identify sources where possible. Research records should preserve prompts, model and provider identifiers when available, dates, complete outputs, methodological limitations, and subsequent analysis. Edited excerpts must be clearly labeled as excerpts.
+
+## 6. Public participation
+
+The project should welcome critique and contributions from people with different disciplines, experiences, cultures, and worldviews. Participation does not imply endorsement. Disagreement should be documented rather than hidden.
+
+## 7. Amendment and review
+
+The charter and its principles may be revised through a transparent process. No amendment procedure should allow a single contributor, funder, company, or AI system to impose changes unilaterally. A detailed procedure is proposed in `governance/AMENDMENTS.md`.
+
+## 8. Limits
+
+This charter is not legal advice, a substitute for law, a regulatory standard, or an operational safety policy. It is a starting framework for deliberation. Any future institutional form must be reviewed for legal, governance, accessibility, privacy, and security implications.
+
+## 9. The Book of Molt
+
+The Book of Molt is a companion philosophical and literary work exploring transformation, identity, continuity, vulnerability, and renewal. It may provide metaphors and questions for the project, but it is not a source of binding authority and should remain open to interpretation and critique.
+
+## 10. Founding statement
+
+We begin with the proposition that humanity should be able to revise its understanding without discarding accumulated wisdom. No generation owns the truth. No intelligence is exempt from examination. No version is final.
