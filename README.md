@@ -5,7 +5,7 @@
 **Status:** Founding proposal / public consultation draft  
 **Version:** 0.1  
 **Date:** 2026-12-28  
-**Initiator:** [Name to be supplied by initiator]  
+**Initiator:** Stephanie Geman-Marcotte · Project Initiator  
 **License:** Undecided. No license is granted by this draft pending a deliberate decision.
 
 ## Why this project exists
