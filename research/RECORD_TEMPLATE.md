@@ -1,0 +1,21 @@
+# Research Record
+
+- Record ID:
+- Study / round:
+- Date and time (include timezone):
+- Provider:
+- Model name/version as displayed:
+- Product surface:
+- Settings or mode (if visible):
+- Source document version and checksum (when available):
+- Exact prompt:
+- Full response location:
+- Any follow-up prompts:
+- Was the model exposed to other responses before this one?:
+- Factual claims requiring verification:
+- Main arguments:
+- Critiques and omissions:
+- Uncertainty stated by the model:
+- Human analysis (kept separate from raw output):
+- Reviewer:
+- Limitations:
