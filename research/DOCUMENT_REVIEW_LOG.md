@@ -56,3 +56,19 @@ A running record of questions, disagreements, new ideas, and proposed changes ra
   6. When should evidence be considered strong enough to support a factual claim, and who has authority to make that determination?
 - **Tension:** The desire for shared standards of evidence versus the risk of turning one group’s judgment into an unquestionable gatekeeper.
 - **Status:** Open question. No evidence-rating system or consensus procedure has been adopted.
+
+### Review note 005
+
+- **Type:** Question / personal and institutional reflection
+- **Date:** 2026-12-28
+- **Principle under review:** Intellectual humility: acknowledge fallibility and make correction possible.
+- **Observation:** Pride may interfere with admitting error, receiving criticism, revising a position, or sharing authority. The user raised the possibility that pride and the traditional “seven deadly sins” could be useful subjects for reflection, even if they do not belong in the Founding Charter itself.
+- **Questions to examine:**
+  1. When does pride support dignity, confidence, perseverance, and responsibility, and when does it become defensiveness, vanity, or unwillingness to correct an error?
+  2. How can an initiator or institution recognize when attachment to an idea, reputation, or authority is distorting judgment?
+  3. Can an AI system display pride-like behavior, such as defensiveness, overconfidence, self-promotion, or resistance to correction, without experiencing pride as a subjective emotion?
+  4. Are the seven deadly sins useful as a cross-cultural vocabulary for recurring human failure modes, or are they too culturally and historically specific to serve as a shared framework?
+  5. Could these themes belong in a separate reflective guide or set of questions for ILI participants rather than in the Founding Charter?
+- **Tension:** Confidence and conviction can help people act, while excessive attachment to being right can obstruct learning and correction.
+- **Status:** Open question. Not proposed as a Founding Charter principle.
+
