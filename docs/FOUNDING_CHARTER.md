@@ -93,7 +93,58 @@ The objective is not to treat every website redesign as a research crisis. It is
 
 ## 6. Public participation
 
-The project should welcome critique and contributions from people with different disciplines, experiences, cultures, and worldviews. Participation does not imply endorsement. Disagreement should be documented rather than hidden.
+The project should welcome critique and contributions from people with different disciplines, experiences, cultures, countries, and worldviews. Participation should be accessible to people regardless of their economic circumstances, education, language, disability, or access to technology.
+
+ILI should make deliberate efforts to include perspectives that are often missing from international discussions. This includes people outside academic and professional institutions, people from underrepresented communities, and people who may not otherwise have the resources or opportunity to participate.
+
+ILI should work toward meaningful participation from every country and region, while recognizing that no individual, organization, or government can represent the full range of perspectives within a population. One person does not represent a country, one organization does not represent a culture, and one academic does not represent a discipline. Silence should not be treated as agreement, and lack of participation should not be treated as lack of interest.
+
+Participation should include several complementary approaches:
+
+- **Open public participation:** anyone should be able to submit questions, criticism, research, personal experience, or proposals.
+- **Structured, randomly selected participation:** ILI should explore periodically convening panels of randomly selected people to deliberate on defined questions. Selection methods may use geographic and demographic criteria to reduce the risk that panels are dominated by people who are already well-connected, highly educated, or motivated to volunteer. The process should be transparent and independently reviewable.
+- **Independent local participation:** ILI should build relationships with independent contributors and organizations in different countries and regions. They may help identify missing perspectives, explain local context, support translation, and organize discussions. They should not be treated as official representatives of their countries or communities.
+
+Randomly selected panels may draw inspiration from jury selection, but should not simply copy the legal jury system. Participants would be invited to examine evidence, question experts, deliberate, identify consequences, and record agreement and disagreement. They would not be expected to act as subject-matter experts or deliver a single verdict. Participation should be voluntary, and practical support should be considered so that people are not excluded by the cost of taking part.
+
+Random selection alone does not guarantee fair representation. If the pool from which people are selected is already unrepresentative, the result may reproduce the same exclusions. ILI should therefore examine how people enter the selection pool and consider additional outreach, accessible ways to respond, translation, compensation for substantial time commitments, and assistance with travel, connectivity, or other participation costs where possible.
+
+ILI should consider participation through multiple formats, including online, telephone, paper-based, and in-person methods. Materials should be made available in relevant languages and accessible formats. The appropriate mix will depend on the question, the communities involved, available resources, and local conditions.
+
+ILI should periodically examine who participates, whose perspectives are missing, and whether contributions receive meaningful consideration. It should maintain an open, revisable **Social Diversity and Participation Register**: a working list of demographic and experiential dimensions that may be relevant when assessing participation. This list may include:
+
+- Geography and location, including country, region, urban, rural, and remote communities.
+- Age and generation.
+- Gender.
+- Economic circumstances, including income, wealth, employment, and economic security.
+- Education and forms of learning, including formal, vocational, and informal education.
+- Occupation and employment circumstances, including professional, technical, manual, agricultural, service, unemployed, and retired people.
+- Disability and accessibility needs.
+- Language, including native, minority, and additional languages.
+- Cultural backgrounds and traditions.
+- Religious, nonreligious, and philosophical perspectives.
+- Access to technology and reliable communications.
+- Migration, displacement, refugee experience, and length of connection to a place.
+- Institutional position, including government, business, academia, civil society, and independent work.
+- Relevant lived experience, especially among people directly affected by the issue being examined.
+
+The register is an aid to noticing gaps, not a checklist to impose on every participant. Some information may be sensitive. ILI should collect it only when there is a clear purpose, explain how it will be used, protect privacy, and allow people to decline to disclose it. Demographic diversity should also be distinguished from diversity of experience and viewpoint: people with similar demographic characteristics may hold very different views, and people with different backgrounds may share a view.
+
+ILI should publish limitations in its participation and representation. It should not claim global consensus when the breadth and methods of consultation do not support that claim. Reports of major consultations should, where practical, describe areas of agreement, disagreement, challenges to the assumptions behind the question, populations or perspectives that were not adequately reached, and important evidence or views that remain unavailable. Minority perspectives should be documented rather than discarded because they are less common.
+
+Participation does not imply endorsement. Disagreement should be documented rather than hidden.
+
+### Open questions about public participation
+
+The following questions remain open and should be examined through research and public discussion. They are not settled policy:
+
+- **Representation or participation:** Does ILI seek to represent humanity, or to make it possible for humanity to participate in shaping the work? What can ILI responsibly claim about either ambition?
+- **Random selection:** Should ILI establish jury-inspired, randomly selected citizen panels? How should participants be selected, how large should panels be, how should countries and regions be included, and how can the selection pool be made broad enough to support meaningful diversity?
+- **Voluntary participation and support:** What forms of compensation, accessibility assistance, translation, travel support, or other practical help are appropriate, and how can these be funded without creating undue influence?
+- **Demographic dimensions:** Which dimensions belong in the Social Diversity and Participation Register? How should the list be revised, and how should ILI balance useful measurement with privacy and the risk of reducing people to categories?
+- **Geographic coverage:** What does meaningful participation from every country and region require in practice, especially where participation is restricted, unsafe, difficult, or not currently possible?
+- **Assessing influence:** How can ILI determine whether contributions were genuinely considered and had a fair opportunity to affect the work, rather than merely being collected and counted?
+- **Claims of breadth:** What evidence and minimum standards should be required before ILI describes a consultation as broadly representative, international, or global?
 
 ## 7. Amendment and review
 
