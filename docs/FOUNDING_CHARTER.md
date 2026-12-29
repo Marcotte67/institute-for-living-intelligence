@@ -14,7 +14,6 @@ ILI seeks to help people understand the possibilities, uncertainties, and challe
 
 ILI does not offer certainty where certainty does not exist.
 
-
 ### Uncertainty, becoming, and the open future
 
 ILI recognizes that humanity does not know what its future evolution will look like. The changes ahead may be technological, cultural, social, biological, philosophical, or forms not yet imagined. This uncertainty is not necessarily a defect to eliminate or a problem that can be solved in advance. It is a condition of being part of a future that remains open.
@@ -60,6 +59,38 @@ When we make an important claim, we should show where the information came from 
 
 The goal is simple: other people should be able to check our work, see what information we used, and understand how we reached our conclusions.
 
+### Preservation of source material
+
+Recording a publication title or website address alone is not enough for evidence that supports important claims or decisions. ILI should preserve the actual versions of important source documents used in its research whenever legally and technically possible.
+
+The Institute should maintain its own source archive, preserving documents, reports, datasets, articles, relevant webpages, and supporting materials as they appeared when accessed. For each important source, the archive should record identifying information such as author, title, publisher, publication date, URL, access date, and date of capture.
+
+Where possible, ILI should preserve the complete document or a usable snapshot of the webpage and the resources needed to understand it. A screenshot alone may not preserve the underlying links, downloadable files, metadata, or context. Web archives should use suitable formats for capturing pages and their associated resources, such as the WARC format, where practical.
+
+Archived materials should retain their original publication information and be linked to the claims, research, questions, and decisions they support. Digital files should include integrity records, such as cryptographic hashes, so later reviewers can check whether an archived file has changed.
+
+When full preservation is not legally permitted or technically possible, ILI should record the available bibliographic information, access date, permitted excerpts, relevant observations, and links to independent archival copies where available. Copyright, licensing, privacy, and security restrictions must be respected.
+
+Original source material should never be silently replaced by a later version. Historical versions must remain identifiable and accessible to authorized reviewers. The archive should preserve the evidence available at the time a conclusion was reached, not merely the latest version of a source.
+
+### Monitoring source changes
+
+Preserving a source does not mean the original source will remain unchanged. Publishers may correct, revise, retract, replace, or remove material after ILI has used it. ILI should periodically check important original sources for changes and compare the current material with the archived version.
+
+Monitoring should include sources that support ILI's claims and conclusions **and sources used to challenge, question, or contradict them**. The Institute must not preserve supportive evidence while allowing contrary evidence to become outdated or disappear from view.
+
+Detected changes should be recorded in a Source Change Register. Each entry should identify the source and archived version, the date the change was detected, what appears to have changed, whether the change may be substantive, and which ILI claims, documents, or decisions may be affected.
+
+Changes should be classified according to their likely significance. Formatting or layout changes may only need to be recorded. New editions, revised data, changed methods, corrected statistics, altered conclusions, retractions, and newly available evidence that contradicts an earlier source should be flagged for review. Broken or removed sources should prompt a search for replacement material or independent archival copies.
+
+Material changes should be placed in a review queue for the next annual Challenge and Review Day. Urgent matters, including significant corrections, retractions, or evidence that may undermine an important ILI claim, should trigger review without waiting for the annual event.
+
+For each flagged change, ILI should record its review status, the decision reached, whether any conclusion or publication needs revision, and the reasons for the decision. Earlier conclusions and their supporting evidence should remain preserved so that the history of the change can be reconstructed.
+
+The objective is not to treat every website redesign as a research crisis. It is to notice when the evidence itself has changed and determine whether that change matters.
+
+**The objective is to preserve not only what ILI concluded, but the evidence that was available when those conclusions were reached, including evidence that challenged those conclusions.**
+
 ## 6. Public participation
 
 The project should welcome critique and contributions from people with different disciplines, experiences, cultures, and worldviews. Participation does not imply endorsement. Disagreement should be documented rather than hidden.
@@ -67,7 +98,6 @@ The project should welcome critique and contributions from people with different
 ## 7. Amendment and review
 
 The charter and its principles may be revised through a transparent process. No amendment procedure should allow a single contributor, funder, company, or AI system to impose changes unilaterally. A detailed procedure is proposed in `governance/AMENDMENTS.md`.
-
 
 ### A regular day for challenge and review
 
