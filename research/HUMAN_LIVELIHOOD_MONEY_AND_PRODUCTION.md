@@ -95,6 +95,34 @@ This is not an endorsement of a particular economic ideology or policy. It is an
 - What happens to purpose, identity, bargaining power, and social participation when paid employment is no longer the primary route to livelihood?
 - How can societies preserve human skills and meaningful participation while benefiting from automation?
 
+### 9. The future of human work and human value
+
+AI and robotics may eventually perform a large share of tasks that currently provide paid employment. Some occupations may be transformed, some may persist in human-centered forms, and others may become economically unnecessary. The pace and extent of these changes are uncertain and will differ across sectors and societies.
+
+The inquiry should distinguish between whether a task can be automated, whether automation is economically attractive, whether people accept it, and whether human participation is itself part of the value being provided.
+
+Potential areas of exploration include:
+
+- **Physical adaptability:** plumbing, construction, repair, emergency response, and work in unpredictable environments.
+- **Human relationship:** caregiving, massage, companionship, counseling, intimacy, and personal services.
+- **Human expression:** live music, visual art, performance, storytelling, and craft.
+- **Trust and accountability:** medical judgment, legal representation, education, leadership, and other roles where people may expect a human to carry responsibility.
+- **Human preference:** activities people could choose to automate but prefer to experience with another person.
+
+These are not predictions that particular occupations are safe from automation. They are dimensions for examining why human work may persist, change, or become a premium preference even when machines can perform similar tasks.
+
+Questions include:
+
+- Which jobs are technically difficult to automate, and which are simply jobs people may prefer to have humans perform?
+- When does human presence, touch, judgment, authorship, or participation form part of the service's value?
+- Could human labor become a luxury good while automated services become the default?
+- What happens to workers' income and bargaining power when a machine can provide a cheaper substitute?
+- How should societies value work that is essential but poorly paid, unpaid, or not recognized by conventional markets?
+- If automation makes most economically necessary work optional, what becomes the basis of income, social status, purpose, and participation?
+- How can people remain economically secure and socially consequential when paid employment is no longer the primary way society distributes purchasing power?
+
+A central distinction should be preserved: **human value is not the same thing as employment value.** A person's worth should not be inferred from whether their labor is demanded by a market. Caregiving, friendship, community maintenance, artistic expression, and other contributions may be socially meaningful even when they generate little conventional income.
+
 ## Comparative and historical approach
 
 The inquiry should examine a wide range of economic arrangements across time and cultures, including systems that predate money, formal markets, states, and written records.
@@ -139,6 +167,8 @@ No single measure, including GDP, wages, employment, productivity, poverty rates
 - What economic arrangements best preserve human agency, resilience, and the ability to meet essential needs?
 - What do different societies consider a fair contribution, a fair reward, and a fair share?
 - Which disagreements are factual, which are about competing values, and which arise from different definitions of a good outcome?
+- If artificial intelligence and robotics can perform most economically necessary work, what determines human economic security, social contribution, dignity, purpose, and access to the wealth society produces?
+- Which activities should remain human-centered because human presence, participation, or relationship is itself part of their value, even when machines can perform the task?
 
 ## Closing proposition
 
