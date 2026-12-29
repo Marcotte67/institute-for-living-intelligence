@@ -113,6 +113,17 @@ Possible pathways include:
 
 These are research possibilities, not a claim that every historical loss followed the same pattern. Evidence will vary by period and place. The project should distinguish documented loss from plausible reconstruction and speculation.
 
+## Knowledge loss and capability loss
+
+Two related but distinct forms of loss deserve attention:
+
+- **Knowledge loss:** people no longer know how to do something, or the knowledge of how to do it has disappeared from a community.
+- **Capability loss:** people may retain instructions or descriptions, but no longer have the practitioners, materials, tools, infrastructure, or practiced competence required to perform the task.
+
+A society might retain a detailed manual for producing a sophisticated material but lose the practical ability to manufacture it. Documentation alone does not guarantee that a capability survives.
+
+This distinction should guide historical research and present-day resilience planning. The project should investigate not only whether information survives, but whether people can still demonstrate, teach, reproduce, adapt, and safely apply the knowledge.
+
 ## Preserve practice, not just information
 
 A library of manuals is valuable, but it is not a substitute for embodied skill.
@@ -184,6 +195,7 @@ The inventory should avoid creating a false sense of security through simplistic
 - How much of human intellectual history has been lost because knowledge was never recorded in durable form?
 - How frequently have human societies lost capabilities, knowledge, or organizational complexity, and under what circumstances?
 - How can we communicate well-established historical evidence to people whose existing worldview makes that evidence difficult to accept?
+- What knowledge is so important that humanity has a responsibility to ensure it never depends on a single person, community, institution, or technology for its survival?
 
 ## Closing proposition
 
