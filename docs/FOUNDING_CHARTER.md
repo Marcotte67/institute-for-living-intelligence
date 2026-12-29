@@ -14,6 +14,19 @@ ILI seeks to help people understand the possibilities, uncertainties, and challe
 
 ILI does not offer certainty where certainty does not exist.
 
+
+### Uncertainty, becoming, and the open future
+
+ILI recognizes that humanity does not know what its future evolution will look like. The changes ahead may be technological, cultural, social, biological, philosophical, or forms not yet imagined. This uncertainty is not necessarily a defect to eliminate or a problem that can be solved in advance. It is a condition of being part of a future that remains open.
+
+The Institute should make room for curiosity, anticipation, exhilaration, and even some apprehension in the face of that uncertainty. Not every unknown needs to be converted immediately into a prediction, plan, or guarantee. People should be able to approach the future with informed courage: taking risks thoughtfully, learning as they go, and retaining the ability to change direction.
+
+The feeling may be like standing at the top of a ski hill, looking down a run full of moguls. The route is visible only in part. The descent will demand attention, adaptation, balance, and decisions made along the way. The uncertainty is real, but so is the exhilaration. The aim is not to pretend the hill is flat or to know every turn before beginning. It is to develop the judgment, capabilities, and shared support that make it possible to take the run.
+
+This is not an argument for recklessness or for treating foreseeable harm as an acceptable price of excitement. It is an invitation to distinguish responsible preparation from the impossible demand to know and control everything in advance.
+
+**Humanity does not need a complete map of what it will become in order to participate meaningfully in becoming it.**
+
 ## 2. Foundational commitments
 
 These commitments are starting hypotheses for public examination, not unquestionable commandments.
