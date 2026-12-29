@@ -29,6 +29,7 @@ This is an inquiry, not a new religion, a claim of moral consensus, or an attemp
 - **The Book of Questions:** unresolved questions, competing hypotheses, and limits of current knowledge.
 - **AI Collaboration Study:** a reproducible comparison of independent AI responses to shared prompts.
 - **Human Capability and Resilience:** preserving essential human skills, cross-training, and community independence when AI or digital infrastructure is unavailable.
+- **Human Livelihood, Money, and the Organization of Production:** examining ownership, automation, economic security, and how the benefits of production are distributed. This includes a new research area on a possible human renaissance through creativity, patronage, and cultural flourishing. [Explore the research](research/HUMAN_LIVELIHOOD_MONEY_AND_PRODUCTION.md).
 - **Boundary Cases:** real-world situations where ethical principles collide, externalities are uncertain, and reasonable answers are difficult. The collection preserves concrete examples for examination without forcing premature verdicts.
 
 ## What this project is not
