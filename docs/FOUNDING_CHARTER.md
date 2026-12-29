@@ -22,7 +22,7 @@ These commitments are starting hypotheses for public examination, not unquestion
 6. **Accountability:** identify who made decisions, on what basis, and with what consequences.
 7. **Stewardship:** consider ecological systems and the interests of future generations.
 8. **Responsible intelligence:** treat capability as a source of responsibility, not an entitlement to control.
-9. **Transparency:** preserve provenance, dissent, and revision history.
+9. **Transparency:** preserve dated records of decisions, versions, changes, sources, dissent, and revision history.
 10. **Revisability:** no interpretation or version is beyond reasoned challenge.
 
 ## 3. Role of AI systems
