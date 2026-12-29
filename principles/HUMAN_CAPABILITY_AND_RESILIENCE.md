@@ -138,6 +138,30 @@ Knowledge should be preserved in several forms:
 
 Where possible, critical instructions should remain available offline and in formats that do not depend on a single vendor, platform, or proprietary service.
 
+## Independent preservation of institutional records
+
+ILI should maintain complete archival copies of its governing documents, research, financial reports, meeting records, decisions, and historical versions in multiple independent locations and in more than one form.
+
+The purpose is to ensure that ILI's institutional memory does not depend entirely on digital infrastructure, a single organization, one location, or one individual.
+
+Proposed safeguards include:
+
+- **Paper archives:** Maintain printed copies of foundational documents, governance rules, important decisions, and periodic complete archival records.
+- **Removable digital copies:** Keep archival copies on removable storage devices, including thumb drives, with appropriate encryption and access controls for sensitive material.
+- **Geographic separation:** Store copies in multiple locations so that one disaster, institutional failure, or infrastructure disruption cannot destroy the entire archive.
+- **Historical versions:** Preserve earlier versions rather than silently replacing them. Changes should be dated, traceable, and accompanied by explanations.
+- **Independent custodians:** Ensure that no single person controls every copy or has the only knowledge needed to locate and access the archive.
+- **Regular verification:** Periodically check that digital copies can be opened, files are complete, and paper records remain readable.
+- **Format independence:** Prefer widely supported, documented file formats that do not depend on one proprietary application or service.
+- **Recovery instructions:** Maintain clear instructions so that people unfamiliar with ILI's original systems can locate, interpret, and restore the records.
+- **Integrity checks:** Use checksums or other appropriate methods to detect accidental corruption or unauthorized changes.
+
+A thumb drive or other storage device should not be assumed to preserve information indefinitely. Digital records require periodic verification and migration to reliable new media and formats.
+
+The archive should preserve not only final documents, but also the history of how ILI's ideas, decisions, policies, and conclusions changed. This makes it possible for future reviewers to understand what was believed at a particular time, what evidence was available, what changed, and why.
+
+**No single technology, location, organization, or individual should be essential to the survival of ILI's institutional memory.**
+
 ## AI's appropriate role
 
 AI can help preserve and distribute knowledge:
