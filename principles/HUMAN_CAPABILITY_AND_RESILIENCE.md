@@ -13,6 +13,10 @@ The objective is not to reject AI or freeze society in an earlier technological 
 
 A resilient society can use advanced tools without becoming helpless when those tools disappear.
 
+This concern extends deep into human history. Long before written records, human groups developed practical, ecological, technical, social, and cultural knowledge. Much of that knowledge was held in people and transmitted through observation, participation, demonstration, storytelling, and practice. When knowledgeable people died, groups became separated, or teaching relationships failed, capabilities and traditions could be lost. The archaeological record preserves only fragments of this history.
+
+A central focus of this work is how communities prevent the loss of essential abilities across generations and between groups. Knowledge that exists in only one person's memory, or in one isolated community without a means of transmission, is vulnerable. Death, displacement, conflict, demographic decline, isolation, and the breakdown of teaching relationships can all interrupt continuity.
+
 ## A guiding principle
 
 **No essential human capability should be allowed to disappear solely because an automated system can perform it today.**
@@ -88,6 +92,27 @@ Communities should build deliberate redundancy:
 
 The aim is not for every person to master everything. It is for every community to have sufficient distributed competence, with no critical skill resting entirely in one person or one digital system.
 
+### Knowledge transfer between groups
+
+Knowledge continuity should not stop at the boundaries of a family, clan, tribe, village, profession, or other community. Where groups interact, they may be able to exchange skills, teachers, materials, and techniques. Where groups become isolated, knowledge can become fragile and specialized capabilities may disappear if the few people who hold them die or leave.
+
+Research should examine how knowledge moved between groups in different periods, how groups learned from one another, and what happened when those connections were interrupted. It should not assume that all groups had the same social structure or that any one label, such as tribe or clan, applies universally.
+
+## How capabilities are lost
+
+The loss of a capability is not necessarily the loss of the underlying human ability to learn it. A particular technique, body of knowledge, or specialized practice may disappear because there are no longer practitioners or because the conditions needed to sustain it have changed.
+
+Possible pathways include:
+- **Death of knowledge holders:** a skill or tradition rests with a small number of people who die before teaching others.
+- **Interrupted teaching:** younger people do not receive sufficient demonstration, practice, or mentoring.
+- **Isolation between groups:** communities do not exchange knowledge, or contact is disrupted.
+- **Population decline or displacement:** a group becomes too small or dispersed to sustain specialized roles and institutions.
+- **Conflict and coercion:** practitioners, institutions, languages, or teaching traditions are destroyed or suppressed.
+- **Environmental and economic change:** the materials, habitats, tools, or social conditions supporting a practice disappear.
+- **Replacement without retention:** a new technology or institution displaces a practice before its knowledge is documented or passed on.
+
+These are research possibilities, not a claim that every historical loss followed the same pattern. Evidence will vary by period and place. The project should distinguish documented loss from plausible reconstruction and speculation.
+
 ## Preserve practice, not just information
 
 A library of manuals is valuable, but it is not a substitute for embodied skill.
@@ -156,6 +181,9 @@ The inventory should avoid creating a false sense of security through simplistic
 - What happens when AI systems become the primary teachers of skills that humans no longer practice?
 - How should societies protect the right and ability to understand, repair, and operate the systems on which they depend?
 - What is the right balance between efficiency through automation and resilience through redundancy?
+- How much of human intellectual history has been lost because knowledge was never recorded in durable form?
+- How frequently have human societies lost capabilities, knowledge, or organizational complexity, and under what circumstances?
+- How can we communicate well-established historical evidence to people whose existing worldview makes that evidence difficult to accept?
 
 ## Closing proposition
 
