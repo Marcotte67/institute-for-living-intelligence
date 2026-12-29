@@ -21,7 +21,7 @@ These commitments are starting hypotheses for public examination, not unquestion
 5. **Pluralism:** allow for differences in cultural, philosophical, and religious beliefs and practices, while maintaining safeguards against coercion and harm.
 6. **Accountability:** identify who made decisions, on what basis, and with what consequences.
 7. **Stewardship:** consider the long-term health of the natural world, the communities that depend on it, and the generations that follow us.
-8. **Responsible intelligence:** treat capability as a source of responsibility, not an entitlement to control.
+8. **Responsible intelligence:** explore how capabilities should be exercised with consideration for their effects on individuals, communities, institutions, and the natural world. Examine the responsibilities associated with anticipating consequences, exercising restraint, acknowledging limitations, mitigating harm, and accepting accountability. Consider whether capability alone can ever confer authority or entitlement to control.
 9. **Transparency:** preserve dated records of decisions, versions, changes, sources, dissent, and revision history.
 10. **Revisability:** no interpretation or version is beyond reasoned challenge.
 
