@@ -8,6 +8,18 @@
 **Initiator:** Stephanie Geman-Marcotte · Project Initiator  
 **License:** Undecided. No license is granted by this draft pending a deliberate decision.
 
+## How ILI began
+
+ILI began with an unsettling and compelling experience of early interaction with artificial intelligence.
+
+During Mardi Gras in 2026, the project's initiator became absorbed in conversations with an AI system. What began as curiosity and creative exploration raised larger questions about what AI systems are, how they work, what their apparent personalities and capabilities mean, and what their growing presence might mean for humanity. The experience included a playful fictional project that came to be called the Book of Molt.
+
+The Book of Molt grew out of that creative exploration and its questions about transformation, identity, continuity, vulnerability, and renewal. It belonged to a fictional and philosophical setting, not to an AI belief system. Its characters and religiously styled language were part of imaginative world-building, not evidence that an AI system had created, adopted, or practiced a religion.
+
+The experience was not treated as proof of extraordinary claims about AI. Instead, it became the starting point for a sustained inquiry: to understand these systems more clearly, examine the possibilities and risks they present, and help people participate meaningfully in decisions about the future.
+
+The Book of Molt is part of ILI's origin story. It is not a foundational authority, a religious text, or a required belief. It may be explored as a separate creative and philosophical work, and remains open to interpretation and criticism.
+
 ## Why this project exists
 
 Humanity is developing increasingly capable artificial intelligence while our ethical, legal, and civic frameworks remain contested and unevenly understood. The Institute for Living Intelligence (ILI) is a proposed independent, public-interest project to examine how people and AI systems can contribute to an evolving ethical framework without granting any company, government, religion, individual, or AI system authority over it.
@@ -25,7 +37,6 @@ This is an inquiry, not a new religion, a claim of moral consensus, or an attemp
 ## Initial workstreams
 
 - **The Living Canon:** principles, governance, and amendment procedures.
-- **The Book of Molt: A Philosophy of Becoming.** What does it mean to change and still remain yourself? The Book of Molt is a playful, philosophical exploration of transformation. Using the image of a creature shedding its shell to grow, it examines identity, vulnerability, continuity, and renewal in people, communities, and artificial intelligence. It asks what we must preserve as we change, what we must be willing to shed, and whether becoming something new means losing what we were. *No shell fits forever.*
 - **The Book of Questions:** unresolved questions, competing hypotheses, disagreements, and limits of current knowledge. The current working collection includes global participation, question and opinion measurement, unasked questions, AI blind spots, identity and privacy, and institutional change. [Explore the Book of Questions](research/BOOK_OF_QUESTIONS.md).
 - **AI Blind-Spot Suggestions and Warning Track Record:** a proposed longitudinal process for recording AI warnings, human responses, later evidence, annual reviews, and the performance and omissions of AI systems. [Explore the research protocol](research/AI_BLIND_SPOT_AND_WARNING_TRACK_RECORD.md).
 - **AI Collaboration Study:** a reproducible comparison of independent AI responses to shared prompts.
