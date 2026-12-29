@@ -10,6 +10,10 @@ The Institute for Living Intelligence (ILI) is a proposed independent public-int
 
 Its purpose is to improve the quality, transparency, and inclusiveness of ethical inquiry. It does not claim to discover a single final moral doctrine.
 
+ILI seeks to help people understand the possibilities, uncertainties, and challenges ahead, and to develop the knowledge and intellectual tools needed to participate meaningfully in shaping the future of human and artificial intelligence.
+
+ILI does not offer certainty where certainty does not exist.
+
 ## 2. Foundational commitments
 
 These commitments are starting hypotheses for public examination, not unquestionable commandments.
