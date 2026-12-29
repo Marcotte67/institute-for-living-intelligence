@@ -40,7 +40,7 @@ These commitments are starting hypotheses for public examination, not unquestion
 7. **Stewardship:** consider the long-term health of the natural world, the communities that depend on it, and the generations that follow us.
 8. **Responsible intelligence:** explore how capabilities should be exercised with consideration for their effects on individuals, communities, institutions, and the natural world. Examine the responsibilities associated with anticipating consequences, exercising restraint, acknowledging limitations, mitigating harm, and accepting accountability. Consider whether capability alone can ever confer authority or entitlement to control.
 9. **Transparency:** show where information came from, what decisions were made, what changed, and where people disagreed. Keep clear records so others can check the work and understand how conclusions were reached.
-10. **Revisability:** no interpretation or version is beyond reasoned challenge.
+10. **Revisability:** every important idea and version must be open to challenge. ILI should arrange regular, public reviews so that questioning and testing our ideas are part of the work, not something we do only when a problem appears.
 
 ## 3. Role of AI systems
 
@@ -67,6 +67,41 @@ The project should welcome critique and contributions from people with different
 ## 7. Amendment and review
 
 The charter and its principles may be revised through a transparent process. No amendment procedure should allow a single contributor, funder, company, or AI system to impose changes unilaterally. A detailed procedure is proposed in `governance/AMENDMENTS.md`.
+
+
+### A regular day for challenge and review
+
+Challenge should be a normal, expected part of the life of the Institute. It should not depend only on someone noticing a problem or having the confidence to speak up. ILI should set aside a regular time each year for a public **Challenge and Review Day** (or a longer review period) when its ideas, principles, evidence, and decisions are deliberately questioned.
+
+The name is inspired by the idea of a public holiday: a date people can expect, prepare for, and take part in. It would not itself be a legal holiday. It would be a shared annual observance of the responsibility to question what we think we know.
+
+ILI should invite challenges from a wide range of groups, including:
+
+- **Schools, colleges, and universities:** students, teachers, researchers, and educators who can test whether ideas are clear, well-supported, and useful.
+- **Scientific and research organizations:** people who can examine evidence, methods, assumptions, and claims about what is known.
+- **Professional and technical organizations:** people with practical experience in fields affected by the ideas being examined, including health, engineering, education, law, technology, and the arts.
+- **Community and civic organizations:** people who understand how decisions affect families, neighborhoods, workers, and local institutions.
+- **Human rights, disability, and public-interest organizations:** groups that can identify who may be overlooked, excluded, or harmed.
+- **Cultural, religious, and philosophical communities:** people with different traditions and ways of understanding human life, meaning, responsibility, and the good.
+- **Businesses, workers, and labor organizations:** people who can examine how proposals affect work, ownership, livelihoods, and economic power.
+- **Independent AI developers and AI research groups:** people who can test technical claims and offer perspectives from different systems and approaches. AI-generated criticism may contribute, but it does not replace human review or accountability.
+- **Young people and organizations representing future generations:** people who will live with the long-term effects of decisions made today.
+- **People directly affected by the issue under review:** those with lived experience should have a meaningful opportunity to question claims and describe consequences that experts or institutions may miss.
+
+No one group should be treated as speaking for everyone. Participation should be broad, and disagreements between groups should be recorded rather than forced into a false consensus.
+
+The annual review should ask:
+- What did we get wrong or fail to notice?
+- Which claims are no longer supported by the evidence?
+- Whose experiences or viewpoints are missing?
+- Have circumstances changed?
+- Are the principles clear enough for people to use?
+- Do two principles conflict in ways we have not adequately addressed?
+- What should be kept, changed, added, or removed, and why?
+
+ILI should publish the questions raised, the evidence and arguments offered, the responses, and any resulting changes. If a challenge is not accepted, the reasons should be explained. A more extensive review of the Charter should take place at regular multi-year intervals, in addition to the annual challenge.
+
+The purpose is not to create a ritual where everyone criticizes something and then goes home unchanged. The purpose is to make it normal for institutions and people to test their own beliefs, show their work, and learn in public.
 
 ## 8. Limits
 
