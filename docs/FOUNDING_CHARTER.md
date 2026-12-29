@@ -39,7 +39,7 @@ These commitments are starting hypotheses for public examination, not unquestion
 6. **Accountability:** identify who made decisions, on what basis, and with what consequences.
 7. **Stewardship:** consider the long-term health of the natural world, the communities that depend on it, and the generations that follow us.
 8. **Responsible intelligence:** explore how capabilities should be exercised with consideration for their effects on individuals, communities, institutions, and the natural world. Examine the responsibilities associated with anticipating consequences, exercising restraint, acknowledging limitations, mitigating harm, and accepting accountability. Consider whether capability alone can ever confer authority or entitlement to control.
-9. **Transparency:** preserve dated records of decisions, versions, changes, sources, dissent, and revision history.
+9. **Transparency:** show where information came from, what decisions were made, what changed, and where people disagreed. Keep clear records so others can check the work and understand how conclusions were reached.
 10. **Revisability:** no interpretation or version is beyond reasoned challenge.
 
 ## 3. Role of AI systems
@@ -54,9 +54,11 @@ ILI should seek institutional and financial independence. No company, donor, gov
 
 Funding sources, material conflicts of interest, and governance relationships should be disclosed. Specific concentration limits and legal structures require public consultation and professional advice before adoption.
 
-## 5. Evidence and provenance
+## 5. Evidence and sources
 
-Material claims should identify sources where possible. Research records should preserve prompts, model and provider identifiers when available, dates, complete outputs, methodological limitations, and subsequent analysis. Edited excerpts must be clearly labeled as excerpts.
+When we make an important claim, we should show where the information came from whenever possible. Keep records of the questions we asked, the AI system or other source we used, when we got the information, and what the source actually said. Note limits or problems with the information. If we quote only part of a response or document, make that clear. Keep records of later changes and explain why they were made.
+
+The goal is simple: other people should be able to check our work, see what information we used, and understand how we reached our conclusions.
 
 ## 6. Public participation
 
