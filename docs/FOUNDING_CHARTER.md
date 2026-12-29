@@ -188,10 +188,6 @@ The purpose is not to create a ritual where everyone criticizes something and th
 
 This charter is not legal advice, a substitute for law, a regulatory standard, or an operational safety policy. It is a starting framework for deliberation. Any future institutional form must be reviewed for legal, governance, accessibility, privacy, and security implications.
 
-## 9. The Book of Molt
-
-The Book of Molt is a companion philosophical and literary work exploring transformation, identity, continuity, vulnerability, and renewal. It may provide metaphors and questions for the project, but it is not a source of binding authority and should remain open to interpretation and critique.
-
-## 10. Founding statement
+## 9. Founding statement
 
 We begin with the proposition that humanity should be able to revise its understanding without discarding accumulated wisdom. No generation owns the truth. No intelligence is exempt from examination. No version is final.
