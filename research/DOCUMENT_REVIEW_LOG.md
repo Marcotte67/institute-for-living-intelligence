@@ -1,3 +1,13 @@
+### Review note 006
+
+- **Type:** Open question / philosophical distinction
+- **Date:** 2026-12-29
+- **Principle under review:** Stewardship.
+- **Preferred working wording:** “Stewardship: consider the long-term health of the natural world, the communities that depend on it, and the generations that follow us.”
+- **Open question:** Does ILI intend to recognize nature as something with its own inherent value, or is its concern primarily our responsibility to preserve the conditions that sustain life?
+- **Issue to examine:** Whether the natural world should be considered morally significant in its own right, independently of its usefulness to humans, alongside the human responsibilities that arise from ecological dependence and intergenerational consequences.
+- **Status:** Open question. The revised wording is reflected in the Charter; the underlying philosophical question remains unresolved.
+
 # ILI Document Review Log
 
 A running record of questions, disagreements, new ideas, and proposed changes raised while reviewing ILI documents. Entries record observations for later consideration; they do not automatically amend or settle the documents.
