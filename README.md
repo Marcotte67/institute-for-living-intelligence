@@ -57,6 +57,8 @@ This is an inquiry, not a new religion, a claim of moral consensus, or an attemp
 At this founding stage, feedback can be submitted through public issues or pull requests once the repository is published. Please be specific, constructive, and transparent about relevant interests or affiliations.
 
 See:
+- [Provisional Institutional Identity](docs/INSTITUTIONAL_IDENTITY.md)
+- [Provisional Glossary](docs/GLOSSARY.md)
 - [Founding Charter](docs/FOUNDING_CHARTER.md)
 - [Research Protocol](research/AI_COLLABORATION_PROTOCOL.md)
 - [Governance and Amendments](governance/AMENDMENTS.md)
