@@ -1,13 +1,51 @@
 # ILI Glossary
 
 **Institute for Living Intelligence**  
-**Version:** 0.1  
+**Version:** 0.2  
 **Date:** 2026-12-30  
 **Status:** Working glossary; entries are provisional unless explicitly marked otherwise.
 
 This glossary is intended to make ILI's central terms understandable and consistent without pretending that unsettled scientific or philosophical questions have already been resolved.
 
 Each main entry should distinguish a working definition, a plain-language explanation, boundaries, open questions, and status. Definitions may be revised as evidence, criticism, and discussion develop.
+
+---
+
+## Living
+
+**Status:** Proposed / provisional  
+**Version:** 0.2  
+**Date:** 2026-12-30
+
+The term *living* has different meanings depending on the context in which it is used. ILI distinguishes the following:
+
+### 1. Living in the context of ILI
+
+Describes an institution, framework, body of knowledge, or process that can develop and change over time through an established, transparent, and accountable process.
+
+Change is not required to be continuous. Stability does not mean something is no longer living. Foundational changes must follow the appropriate adopted procedures.
+
+Examples include ILI's Charter, glossary, institutional identity, and evolving collection of open questions.
+
+### 2. Living in the biological context
+
+Describes organisms and biological systems that exhibit characteristics of life, including processes such as growth, metabolism, regulation, reproduction, and response to their environments.
+
+Biological change occurs through biological mechanisms. It does not require institutional approval.
+
+Examples include humans, animals, plants, and microorganisms.
+
+### 3. Living in the artificial intelligence context
+
+Describes an AI system or process that can develop or change through mechanisms such as training, adaptation, updates, feedback, or interaction with its environment.
+
+Such changes depend on the system's architecture and design. They may be initiated internally, externally, or through a combination of both.
+
+The use of *living* in this context does not establish that an AI system is biologically alive, conscious, or sentient.
+
+### Interpretive caution
+
+These three contexts are related but not interchangeable. Biological life is a biological matter; changes in AI systems depend on their technical design and operation; and institutional life concerns continuity, development, and governed revision. The use of the same word does not imply that organisms, AI systems, and institutions have equivalent properties or moral standing.
 
 ---
 
@@ -47,7 +85,7 @@ Living Intelligence does not, by itself, mean that:
 - Where does one intelligence end and another begin?
 - Is consciousness necessary for some or all forms of intelligence?
 - What does it mean for intelligence to evolve?
-- What meaning should the word *living* carry in this term: dynamic development, a broader category of intelligence, or something else?
+- How should the term *living* be understood when applied to intelligence across biological, artificial, and hybrid contexts?
 
 ### Conceptual foundation
 
@@ -59,10 +97,12 @@ ILI uses a three-part working model:
 
 These elements are conceptually distinguishable, but they are not assumed to be independent. They may influence one another and evolve together. The model does not assume that intelligence can be separated from its substrate.
 
-### Interpretive caution
-
-The word *living* is not being used here as a claim that artificial systems are biologically alive. One possible interpretation is that it describes intelligence as a dynamic process that develops, adapts, interacts, and changes. Another possibility is that it names a broader category of intelligence that includes biological, artificial, and hybrid forms. The distinction remains open for investigation.
-
 ### Provenance note
 
-This is a provisional working definition assembled during an ILI discussion on December 30, 2026. It is not a verbatim quotation from the initiator, a formally adopted Charter amendment, or an established scientific definition. It should be treated as a proposal for review and revision.
+The Living Intelligence definition is a provisional working definition assembled during an ILI discussion on December 30, 2026. It is not a verbatim quotation from the initiator, a formally adopted Charter amendment, or an established scientific definition. It remains open to review and revision.
+
+---
+
+## Other glossary terms
+
+The remaining glossary entries will be developed and revised as the Institute's inquiry progresses.
