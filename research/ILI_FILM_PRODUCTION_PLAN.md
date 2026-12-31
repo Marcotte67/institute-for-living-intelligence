@@ -55,16 +55,21 @@ These are candidates to evaluate, not endorsements or purchasing decisions. Prod
 
 | Application | Potential role | Why consider it | Caution |
 |---|---|---|---|
-| **OpenAI Sora** | Text/image-to-video generation and visual exploration | Candidate for cinematic shots and rapid concept iteration | Verify current access, clip limits, consistency controls, and commercial terms |
-| **Google Veo** | Generative video | Candidate for realistic motion, cinematic shots, and image-guided generation | Access and feature availability may depend on product and region |
-| **Runway** | Generative video and creative production workflow | Candidate for shot generation, iteration, and video editing tools | Test character continuity and total cost across many shots |
-| **Kling AI** | Generative video | Candidate for image-to-video and character-led sequences | Verify plan limits, rights, availability, and workflow reliability |
-| **Adobe Premiere Pro** | Professional editing and finishing | Established editing workflow and handoff destination for an editor | Better suited to finishing than to avoiding all production learning |
+| **Runway** | Generative video and creative production workflow | Strong candidate for reference-led shots, character continuity, shot iteration, and editing in one workspace | Test consistency, usable clips per credit, and the exact plan's commercial terms |
+| **Google Flow / Veo** | Generative video and scene creation | Candidate for naturalistic cinematic footage and generated audio; worth testing against the same Ray reference | Access, clip limits, audio controls, and commercial terms vary by product and plan |
+| **Kling AI** | Generative video | Candidate for realistic motion, reference-led character shots, and multi-shot sequences | Verify exact model, plan, output rights, watermarks, and commercial-use terms |
+| **Adobe Firefly** | Generative video and Adobe workflow integration | Worth considering where a more rights-conscious commercial workflow and handoff to Adobe editing tools matter | Confirm the current model, generation limits, and terms for any partner model |
+| **Higgsfield** | AI video production studio | Candidate for cinematic camera control and character-led visual sequences | Check model choice, credit costs, and exact commercial terms |
+| **Luma Dream Machine** | Image-to-video and cinematic b-roll | Candidate for animating approved still references and creating atmospheric cutaways | Test character stability and control over specific actions |
+| **Pika** | Short-form effects and stylized clips | Useful for quick visual experiments or social cutdowns | Less likely to be the primary tool for a grounded, character-led narrative |
+| **Adobe Premiere Pro** | Professional editing and finishing | Established handoff destination for a professional editor | Not necessary for the project initiator to learn |
 | **DaVinci Resolve** | Editing, color, audio, and finishing | Strong professional finishing option; free version may be sufficient for some work | Powerful but has a learning curve; likely best used by an editor |
 | **ElevenLabs** | Voice generation and narration experiments | Useful for testing narrator tone and timing before hiring a voice actor | Confirm voice rights, consent requirements, and commercial terms |
 | **Descript** | Script-based audio/video editing and transcription | May simplify narration revisions, transcripts, and rough assembly | Evaluate whether its editing model fits the chosen production workflow |
 | **Canva** | Titles, end cards, simple layouts, and social adaptations | Accessible for lightweight graphics and versioning | Not a substitute for cinematic production or professional finishing |
 | **Figma** | Interface and storyboard design | Useful for screen layouts, clickable flows, and reviewable design files | Separate from the video-generation workflow; do not treat mockups as working product behavior |
+
+**Not on the current shortlist: OpenAI Sora.** Its web/app experience and API were discontinued in 2026, so it should not be treated as an available production option.
 
 ### Selection principle
 
@@ -77,7 +82,7 @@ Do not subscribe to several video services at once. Select at most two candidate
 - Watermarks, licensing, privacy, and commercial-use terms.
 - Ability to export assets for a professional editor.
 
-Choose the tool that produces the most usable footage with the least friction, not the one with the most impressive demo reel.
+Choose the tool that produces the most usable footage with the least friction, not the one with the most impressive demo reel. Evaluate cost per *usable* clip, not merely subscription price or advertised credit count.
 
 ## 5. What ILI can prototype internally
 
