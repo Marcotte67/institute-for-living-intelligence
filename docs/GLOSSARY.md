@@ -103,6 +103,58 @@ The Living Intelligence definition is a provisional working definition assembled
 
 ---
 
+## Canon
+
+**Status:** Proposed / provisional  
+**Version:** 0.1  
+**Date:** 2026-12-30
+
+### Working definition
+
+Within the Institute for Living Intelligence, *canon* refers to the evolving body of formally recognized definitions, principles, frameworks, decisions, and foundational materials that establish the Institute's shared intellectual identity and institutional continuity.
+
+The ILI Canon is authoritative as a record of what the Institute has formally recognized or adopted. Its inclusion of an idea does not, by itself, establish that the idea is universally true, scientifically settled, or beyond revision.
+
+### Plain-language explanation
+
+The canon is the material that ILI officially recognizes as part of its foundation: what the Institute has defined, agreed to, or adopted. It helps people understand what ILI stands for and what ideas currently form its shared framework.
+
+### Boundaries
+
+Inclusion in the ILI Canon does not automatically mean that:
+
+- A statement is an established scientific fact.
+- An idea is universally accepted or beyond legitimate disagreement.
+- A hypothesis has been proven.
+- A canonical definition or principle can never be changed.
+- Every discussion, observation, or proposal becomes an institutional position.
+
+The canon is distinct from the broader archive of the Institute's work and from exploratory material that has not been formally recognized or adopted.
+
+### Open questions
+
+- What process and level of review are required for material to enter the canon?
+- Who has authority to adopt, amend, or retire canonical material?
+- How should dissenting or minority positions be represented?
+- How should the Institute preserve earlier versions and explain significant changes?
+- Should *Living Canon* be used as a distinct term for the canon's capacity for governed development and revision, or simply as a description of the ILI Canon?
+
+### Relationship to other ILI records
+
+ILI may distinguish three complementary categories:
+
+1. **Canon:** Material formally recognized or adopted as part of the Institute's shared intellectual and institutional foundation.
+2. **Archive:** The historical record of ideas, observations, discussions, decisions, and earlier versions, including material no longer current.
+3. **Exploratory material:** Questions, hypotheses, experiments, proposals, and developing ideas that have not yet been adopted into the canon.
+
+Material may move from exploratory work into the canon through an appropriate review and adoption process. Canonical material may later be revised or retired, while its history remains available in the archive.
+
+### Provenance note
+
+This working definition was developed during an ILI discussion on December 30, 2026, in response to a question about whether *canon* was an appropriate term for the Institute's formally recognized body of knowledge and principles. It is a proposed glossary entry, not a claim that a formal adoption procedure has already been established.
+
+---
+
 ## Other glossary terms
 
 The remaining glossary entries will be developed and revised as the Institute's inquiry progresses.
